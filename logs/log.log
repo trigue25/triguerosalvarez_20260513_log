@@ -1,0 +1,6 @@
+
+13-05-2026 19:27:28.442200 CST ::1 [notice]: referer:  Dirección IP no autorizada ha cargado el archivo C:\xampp\htdocs\triguerosalvarez_20260513_log\log_practica\index.php ha sido redirigido a: https://www.ufg.edu.sv/ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0
+13-05-2026 19:33:40.225700 CST 127.0.0.1 [info]: referer: NULL REFERER El archivo C:\xampp\htdocs\triguerosalvarez_20260513_log\index.php ha sido cargado Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0
+13-05-2026 19:34:57.290200 CST 127.0.0.1 [notice]: referer: http://localhost/triguerosalvarez_20260513_log/ Credenciales incorrectas enviadas hacia //localhost/triguerosalvarez_20260513_log/core/process.php Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0
+13-05-2026 19:34:57.337300 CST 127.0.0.1 [info]: referer: http://localhost/triguerosalvarez_20260513_log/ El archivo C:\xampp\htdocs\triguerosalvarez_20260513_log\index.php ha sido cargado Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0
+13-05-2026 19:36:40.907300 CST 127.0.0.1 [notice]: referer: http://localhost/triguerosalvarez_20260513_log/?status=7 El cliente inició sesión correctamente Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0
